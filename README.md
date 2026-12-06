@@ -64,7 +64,4 @@ Santo André, Brazil
   <a href="https://www.linkedin.com/in/carlosborba/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/carlosborba">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  </a>
 </p>
