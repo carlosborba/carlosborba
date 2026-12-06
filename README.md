@@ -28,6 +28,10 @@ Computer Science undergraduate at [UFABC](https://www.ufabc.edu.br/), interested
 </tr>
 </table>
 
+## Community
+
+- Member of **GRUB**, UFABC's Competitive Programming Study Group, focused on algorithmic problem-solving, data structures and ICPC preparation.
+
 ## Languages and Tools
 
 <p>
