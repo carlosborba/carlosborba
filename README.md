@@ -32,18 +32,6 @@ Computer Science undergraduate at [UFABC](https://www.ufabc.edu.br/), interested
 
 - Member of **GRUB**, UFABC's Competitive Programming Study Group, focused on algorithmic problem-solving, data structures and ICPC preparation.
 
-## Languages and Tools
-
-<p>
-  <img src="https://cdn.simpleicons.org/c/555555" height="32" alt="C" />
-  <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="32" alt="C++" />
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="32" alt="Python" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="32" alt="Git" />
-  <img src="https://cdn.simpleicons.org/github/181717" height="32" alt="GitHub" />
-  <img src="https://cdn.simpleicons.org/linux/FCC624" height="32" alt="Linux" />
-  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" height="32" alt="Bash" />
-</p>
-
 ## Current Focus
 
 - Strengthening foundations in C and C++.
